@@ -1,0 +1,14 @@
+category,merchant,transactions,gross,refunds,net
+Education,Bookstore,47,18741,0,18741
+Education,Course materials,3,8100,0,8100
+Education,Printing centre,45,2502,0,2502
+Entertainment,Cinema,55,15462,0,15462
+Food,Campus canteen,47,7684,0,7684
+Food,Grocery shop,53,11794,0,11794
+Health,Pharmacy,51,11550,0,11550
+Housing,Hostel accommodation,12,72000,0,72000
+Shopping,Stationery shop,71,18448,3750,14698
+Transport,Bus,55,2324,0,2324
+Transport,Metro,55,4224,0,4224
+Uncategorised,Grocery shop,1,260,0,260
+Utilities,Mobile recharge,12,3971,0,3971

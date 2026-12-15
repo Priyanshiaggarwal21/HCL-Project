@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "64100cce261cd673f1a1",
+  "position": {
+    "x": 20,
+    "y": 120,
+    "width": 240,
+    "height": 105,
+    "z": 3000,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expenses"
+                    }
+                  },
+                  "Property": "Net Spend"
+                }
+              },
+              "queryRef": "Expenses.Net Spend",
+              "nativeQueryRef": "Net Spend"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

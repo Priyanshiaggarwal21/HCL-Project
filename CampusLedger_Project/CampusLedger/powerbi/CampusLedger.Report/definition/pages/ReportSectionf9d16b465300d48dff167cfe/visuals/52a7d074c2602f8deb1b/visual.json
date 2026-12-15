@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "52a7d074c2602f8deb1b",
+  "position": {
+    "x": 20,
+    "y": 230,
+    "width": 1240,
+    "height": 455,
+    "z": 0,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expenses"
+                    }
+                  },
+                  "Property": "category"
+                }
+              },
+              "queryRef": "Expenses.category",
+              "nativeQueryRef": "category",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expenses"
+                    }
+                  },
+                  "Property": "merchant"
+                }
+              },
+              "queryRef": "Expenses.merchant",
+              "nativeQueryRef": "merchant",
+              "active": false
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expenses"
+                    }
+                  },
+                  "Property": "Gross Expenses"
+                }
+              },
+              "queryRef": "Expenses.Gross Expenses",
+              "nativeQueryRef": "Gross Expenses"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,30 @@
+test_budget_utilisation (test_analytics.AnalyticsTests.test_budget_utilisation) ... ok
+test_merchant_reconciliation (test_analytics.AnalyticsTests.test_merchant_reconciliation) ... ok
+test_payment_reconciliation (test_analytics.AnalyticsTests.test_payment_reconciliation) ... ok
+test_priority_reconciliation (test_analytics.AnalyticsTests.test_priority_reconciliation) ... ok
+test_quality_export (test_analytics.AnalyticsTests.test_quality_export) ... ok
+test_embedded_csv (test_native_source.NativeSource.test_embedded_csv) ... ok
+test_sql_bundle (test_native_source.NativeSource.test_sql_bundle) ... ok
+test_visual_fields (test_native_source.NativeSource.test_visual_fields) ... ok
+test_budget (test_pipeline.Tests.test_budget) ... ok
+test_equal_budget (test_pipeline.Tests.test_equal_budget) ... ok
+test_manual_aggregation (test_pipeline.Tests.test_manual_aggregation) ... ok
+test_missing_budget (test_pipeline.Tests.test_missing_budget) ... ok
+test_month_end (test_pipeline.Tests.test_month_end) ... ok
+test_reasons (test_pipeline.Tests.test_reasons) ... ok
+test_refunds (test_pipeline.Tests.test_refunds) ... ok
+test_row_reconciliation (test_pipeline.Tests.test_row_reconciliation) ... ok
+test_saved_csv (test_pipeline.Tests.test_saved_csv) ... ok
+test_uncategorised (test_pipeline.Tests.test_uncategorised) ... ok
+test_all_json_parse (test_powerbi_source.PowerBISourceTests.test_all_json_parse) ... ok
+test_model_data_matches_csv (test_powerbi_source.PowerBISourceTests.test_model_data_matches_csv) ... ok
+test_visual_field_references (test_powerbi_source.PowerBISourceTests.test_visual_field_references) ... ok
+test_all_analysis_queries (test_sql_compat.SQLCompatibilityTests.test_all_analysis_queries) ... ok
+test_constraints (test_sql_compat.SQLCompatibilityTests.test_constraints) ... ok
+test_empty_equal_and_above_budget_view (test_sql_compat.SQLCompatibilityTests.test_empty_equal_and_above_budget_view) ... ok
+test_monthly_view (test_sql_compat.SQLCompatibilityTests.test_monthly_view) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.105s
+
+OK

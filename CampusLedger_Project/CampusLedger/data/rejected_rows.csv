@@ -1,0 +1,4 @@
+transaction_id,date,category,merchant,amount,kind,payment,reason
+CL0001,2024-01-01,Housing,Hostel accommodation,6000,Expense,Bank transfer,Duplicate ID
+BAD1,2024-02-30,Food,Invalid date,100,Expense,Cash,Invalid date
+BAD2,2024-04-12,Food,Invalid amount,-100,Expense,Cash,Invalid amount

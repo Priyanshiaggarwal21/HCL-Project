@@ -1,0 +1,22 @@
+{
+  "raw_rows": 510,
+  "accepted_rows": 507,
+  "rejected_rows": 3,
+  "rejection_reasons": {
+    "Duplicate ID": 1,
+    "Invalid date": 1,
+    "Invalid amount": 1
+  },
+  "uncategorised_rows": 1,
+  "gross_expenses": 177060,
+  "refunds": 3750,
+  "net_spend": 173310,
+  "budget": 183000,
+  "breach_months": [
+    "2024-01",
+    "2024-02",
+    "2024-07",
+    "2024-10"
+  ],
+  "sqlite_monthly_reconciliation": "PASS"
+}

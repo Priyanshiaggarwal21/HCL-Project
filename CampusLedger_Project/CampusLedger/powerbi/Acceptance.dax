@@ -1,0 +1,6 @@
+// Run in DAX query view after Refresh. Compare with docs/native-verification.md.
+EVALUATE
+ROW("Gross", [Gross Expenses], "Refunds", [Refunds], "Net", [Net Spend], "Budget", [Monthly Budget], "Breaches", [Budget Breaches], "Transactions", [Transactions], "Essential", [Essential Spend], "Discretionary", [Discretionary Spend])
+EVALUATE
+SUMMARIZECOLUMNS(Budgets[month], "Net", [Net Spend], "Budget", [Monthly Budget], "Breaches", [Budget Breaches])
+ORDER BY Budgets[month]

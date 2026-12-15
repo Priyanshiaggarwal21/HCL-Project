@@ -1,0 +1,15 @@
+Net Spend = SUM(Expenses[net_amount])
+
+Gross Expenses = CALCULATE(SUM(Expenses[amount]), Expenses[kind] = "Expense")
+
+Refunds = CALCULATE(SUM(Expenses[amount]), Expenses[kind] = "Refund")
+
+Transactions = COUNTROWS(Expenses)
+
+Monthly Budget = SUM(Budgets[budget])
+
+Essential Spend = CALCULATE([Gross Expenses], KEEPFILTERS(Expenses[category] IN {"Housing","Utilities","Food","Transport","Health","Education"}))
+
+Discretionary Spend = CALCULATE([Gross Expenses], KEEPFILTERS(Expenses[category] IN {"Shopping","Entertainment"}))
+
+Budget Breaches = SUMX(VALUES(Budgets[month]), IF(CALCULATE([Net Spend], REMOVEFILTERS(Expenses[category]), REMOVEFILTERS(Expenses[payment])) > CALCULATE([Monthly Budget]), 1, 0))

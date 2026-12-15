@@ -1,0 +1,5 @@
+payment,transactions,gross,refunds,net
+Bank transfer,12,72000,0,72000
+Card,161,37945,3750,34195
+Cash,167,31708,0,31708
+UPI,167,35407,0,35407

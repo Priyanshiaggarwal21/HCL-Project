@@ -1,0 +1,511 @@
+transaction_id,date,category,merchant,amount,kind,payment
+CL0001,2024-01-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0002,2024-01-05,Utilities,Mobile recharge,320,Expense,UPI
+CL0003,2024-01-08,Food,Campus canteen,237,Expense,Cash
+CL0004,2024-01-11,Health,Pharmacy,247,Expense,Cash
+CL0005,2024-01-30,Education,Printing centre,46,Expense,Card
+CL0006,2024-01-05,Food,Campus canteen,190,Expense,Card
+CL0007,2024-01-06,Health,Pharmacy,258,Expense,UPI
+CL0008,2024-01-28,,Grocery shop,260,Expense,Card
+CL0009,2024-01-21,Transport,Metro,48,Expense,Cash
+CL0010,2024-01-17,Food,Grocery shop,296,Expense,Card
+CL0011,2024-01-11,Food,Campus canteen,167,Expense,Cash
+CL0012,2024-01-24,Food,Grocery shop,173,Expense,Cash
+CL0013,2024-01-12,Food,Campus canteen,239,Expense,Card
+CL0014,2024-01-14,Education,Printing centre,89,Expense,UPI
+CL0015,2024-01-25,Health,Pharmacy,176,Expense,Cash
+CL0016,2024-01-04,Transport,Bus,65,Expense,Cash
+CL0017,2024-01-25,Transport,Metro,45,Expense,UPI
+CL0018,2024-01-22,Shopping,Stationery shop,294,Expense,Card
+CL0019,2024-01-30,Education,Bookstore,447,Expense,UPI
+CL0020,2024-01-25,Food,Grocery shop,289,Expense,Cash
+CL0021,2024-01-05,Entertainment,Cinema,321,Expense,Cash
+CL0022,2024-01-14,Entertainment,Cinema,424,Expense,Card
+CL0023,2024-01-11,Education,Printing centre,61,Expense,Card
+CL0024,2024-01-03,Food,Campus canteen,173,Expense,Card
+CL0025,2024-01-11,Transport,Metro,104,Expense,Cash
+CL0026,2024-01-21,Food,Campus canteen,138,Expense,UPI
+CL0027,2024-01-05,Food,Campus canteen,64,Expense,Card
+CL0028,2024-01-05,Education,Bookstore,216,Expense,UPI
+CL0029,2024-01-14,Education,Bookstore,569,Expense,Cash
+CL0030,2024-01-31,Transport,Metro,42,Expense,UPI
+CL0031,2024-01-22,Shopping,Stationery shop,497,Expense,UPI
+CL0032,2024-01-26,Food,Grocery shop,169,Expense,UPI
+CL0033,2024-01-06,Education,Bookstore,345,Expense,Card
+CL0034,2024-01-15,Shopping,Stationery shop,252,Expense,Card
+CL0035,2024-01-23,Education,Bookstore,243,Expense,Cash
+CL0036,2024-01-29,Food,Campus canteen,173,Expense,UPI
+CL0037,2024-01-14,Education,Bookstore,193,Expense,Card
+CL0038,2024-01-03,Shopping,Stationery shop,292,Expense,Card
+CL0039,2024-01-16,Health,Pharmacy,252,Expense,Cash
+CL0040,2024-01-20,Transport,Bus,55,Expense,UPI
+CL0041,2024-01-24,Food,Grocery shop,225,Expense,Cash
+CL0042,2024-01-31,Shopping,Stationery shop,175,Refund,Card
+CL0043,2024-02-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0044,2024-02-05,Utilities,Mobile recharge,299,Expense,UPI
+CL0045,2024-02-29,Entertainment,Cinema,134,Expense,Cash
+CL0046,2024-02-20,Shopping,Stationery shop,141,Expense,Cash
+CL0047,2024-02-22,Food,Campus canteen,134,Expense,Cash
+CL0048,2024-02-29,Entertainment,Cinema,225,Expense,Card
+CL0049,2024-02-03,Food,Grocery shop,281,Expense,Cash
+CL0050,2024-02-08,Food,Grocery shop,334,Expense,UPI
+CL0051,2024-02-24,Education,Bookstore,438,Expense,UPI
+CL0052,2024-02-08,Transport,Bus,50,Expense,Cash
+CL0053,2024-02-16,Food,Grocery shop,197,Expense,Cash
+CL0054,2024-02-27,Shopping,Stationery shop,329,Expense,UPI
+CL0055,2024-02-06,Entertainment,Cinema,357,Expense,Card
+CL0056,2024-02-06,Transport,Bus,28,Expense,Cash
+CL0057,2024-02-28,Education,Printing centre,31,Expense,Cash
+CL0058,2024-02-18,Education,Bookstore,458,Expense,Card
+CL0059,2024-02-13,Education,Bookstore,251,Expense,Card
+CL0060,2024-02-10,Transport,Metro,90,Expense,Card
+CL0061,2024-02-09,Food,Grocery shop,343,Expense,UPI
+CL0062,2024-02-13,Food,Campus canteen,69,Expense,Card
+CL0063,2024-02-11,Education,Bookstore,394,Expense,Cash
+CL0064,2024-02-26,Transport,Metro,38,Expense,Cash
+CL0065,2024-02-10,Transport,Metro,55,Expense,UPI
+CL0066,2024-02-21,Health,Pharmacy,372,Expense,Cash
+CL0067,2024-02-13,Food,Campus canteen,141,Expense,UPI
+CL0068,2024-02-04,Entertainment,Cinema,288,Expense,UPI
+CL0069,2024-02-15,Education,Printing centre,21,Expense,Card
+CL0070,2024-02-02,Entertainment,Cinema,238,Expense,Cash
+CL0071,2024-02-26,Education,Printing centre,40,Expense,UPI
+CL0072,2024-02-08,Entertainment,Cinema,271,Expense,Cash
+CL0073,2024-02-28,Shopping,Stationery shop,313,Expense,Card
+CL0074,2024-02-08,Entertainment,Cinema,179,Expense,Card
+CL0075,2024-02-15,Food,Grocery shop,152,Expense,Card
+CL0076,2024-02-04,Entertainment,Cinema,253,Expense,UPI
+CL0077,2024-02-18,Entertainment,Cinema,351,Expense,Cash
+CL0078,2024-02-11,Transport,Metro,116,Expense,Cash
+CL0079,2024-02-24,Food,Campus canteen,229,Expense,Cash
+CL0080,2024-02-28,Transport,Metro,84,Expense,UPI
+CL0081,2024-02-04,Food,Grocery shop,149,Expense,Card
+CL0082,2024-02-03,Entertainment,Cinema,188,Expense,UPI
+CL0083,2024-02-22,Transport,Bus,46,Expense,Cash
+CL0084,2024-02-29,Shopping,Stationery shop,200,Refund,Card
+CL0085,2024-02-21,Education,Course materials,2700,Expense,Card
+CL0086,2024-03-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0087,2024-03-05,Utilities,Mobile recharge,271,Expense,UPI
+CL0088,2024-03-01,Education,Printing centre,46,Expense,Card
+CL0089,2024-03-24,Food,Campus canteen,236,Expense,Cash
+CL0090,2024-03-17,Food,Campus canteen,225,Expense,Cash
+CL0091,2024-03-19,Transport,Bus,36,Expense,Cash
+CL0092,2024-03-20,Health,Pharmacy,232,Expense,Card
+CL0093,2024-03-14,Shopping,Stationery shop,196,Expense,Cash
+CL0094,2024-03-31,Entertainment,Cinema,300,Expense,Card
+CL0095,2024-03-30,Health,Pharmacy,96,Expense,Card
+CL0096,2024-03-11,Transport,Metro,49,Expense,Card
+CL0097,2024-03-11,Health,Pharmacy,302,Expense,Cash
+CL0098,2024-03-08,Entertainment,Cinema,440,Expense,Card
+CL0099,2024-03-20,Transport,Metro,36,Expense,Cash
+CL0100,2024-03-28,Transport,Metro,48,Expense,Cash
+CL0101,2024-03-22,Transport,Metro,43,Expense,Cash
+CL0102,2024-03-09,Food,Campus canteen,231,Expense,UPI
+CL0103,2024-03-09,Transport,Bus,47,Expense,UPI
+CL0104,2024-03-28,Transport,Metro,127,Expense,Card
+CL0105,2024-03-04,Food,Grocery shop,148,Expense,Card
+CL0106,2024-03-30,Food,Grocery shop,152,Expense,Cash
+CL0107,2024-03-04,Food,Grocery shop,170,Expense,Card
+CL0108,2024-03-29,Shopping,Stationery shop,133,Expense,UPI
+CL0109,2024-03-17,Transport,Metro,100,Expense,Cash
+CL0110,2024-03-24,Shopping,Stationery shop,139,Expense,Cash
+CL0111,2024-03-08,Shopping,Stationery shop,125,Expense,Cash
+CL0112,2024-03-29,Transport,Bus,29,Expense,UPI
+CL0113,2024-03-12,Transport,Bus,34,Expense,Cash
+CL0114,2024-03-21,Health,Pharmacy,273,Expense,Card
+CL0115,2024-03-24,Entertainment,Cinema,186,Expense,Card
+CL0116,2024-03-18,Health,Pharmacy,221,Expense,UPI
+CL0117,2024-03-01,Health,Pharmacy,186,Expense,UPI
+CL0118,2024-03-12,Education,Bookstore,301,Expense,UPI
+CL0119,2024-03-09,Food,Grocery shop,161,Expense,Cash
+CL0120,2024-03-30,Education,Printing centre,26,Expense,UPI
+CL0121,2024-03-24,Entertainment,Cinema,194,Expense,UPI
+CL0122,2024-03-05,Entertainment,Cinema,249,Expense,Card
+CL0123,2024-03-16,Shopping,Stationery shop,395,Expense,Card
+CL0124,2024-03-22,Shopping,Stationery shop,255,Expense,UPI
+CL0125,2024-03-22,Transport,Bus,46,Expense,UPI
+CL0126,2024-03-27,Transport,Metro,40,Expense,Cash
+CL0127,2024-03-31,Shopping,Stationery shop,225,Refund,Card
+CL0128,2024-04-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0129,2024-04-05,Utilities,Mobile recharge,259,Expense,UPI
+CL0130,2024-04-08,Education,Printing centre,71,Expense,Cash
+CL0131,2024-04-18,Entertainment,Cinema,204,Expense,Card
+CL0132,2024-04-18,Entertainment,Cinema,343,Expense,UPI
+CL0133,2024-04-05,Health,Pharmacy,108,Expense,UPI
+CL0134,2024-04-10,Transport,Metro,93,Expense,Card
+CL0135,2024-04-18,Food,Campus canteen,70,Expense,UPI
+CL0136,2024-04-24,Shopping,Stationery shop,125,Expense,Cash
+CL0137,2024-04-04,Transport,Metro,86,Expense,UPI
+CL0138,2024-04-01,Education,Printing centre,63,Expense,Card
+CL0139,2024-04-18,Shopping,Stationery shop,409,Expense,Cash
+CL0140,2024-04-19,Health,Pharmacy,125,Expense,UPI
+CL0141,2024-04-08,Transport,Bus,27,Expense,Cash
+CL0142,2024-04-27,Transport,Metro,64,Expense,UPI
+CL0143,2024-04-18,Transport,Metro,104,Expense,UPI
+CL0144,2024-04-13,Entertainment,Cinema,430,Expense,Card
+CL0145,2024-04-10,Entertainment,Cinema,254,Expense,UPI
+CL0146,2024-04-12,Food,Grocery shop,333,Expense,Cash
+CL0147,2024-04-30,Food,Campus canteen,230,Expense,Cash
+CL0148,2024-04-28,Education,Printing centre,52,Expense,Cash
+CL0149,2024-04-15,Health,Pharmacy,130,Expense,UPI
+CL0150,2024-04-15,Education,Printing centre,27,Expense,UPI
+CL0151,2024-04-18,Entertainment,Cinema,196,Expense,Card
+CL0152,2024-04-11,Food,Grocery shop,253,Expense,UPI
+CL0153,2024-04-15,Food,Grocery shop,214,Expense,Cash
+CL0154,2024-04-22,Shopping,Stationery shop,353,Expense,UPI
+CL0155,2024-04-15,Education,Bookstore,665,Expense,Card
+CL0156,2024-04-07,Education,Bookstore,531,Expense,Card
+CL0157,2024-04-04,Health,Pharmacy,344,Expense,Card
+CL0158,2024-04-04,Education,Bookstore,228,Expense,UPI
+CL0159,2024-04-20,Food,Grocery shop,164,Expense,Cash
+CL0160,2024-04-18,Transport,Metro,91,Expense,Cash
+CL0161,2024-04-24,Education,Printing centre,75,Expense,Cash
+CL0162,2024-04-25,Education,Printing centre,58,Expense,UPI
+CL0163,2024-04-19,Food,Campus canteen,157,Expense,Cash
+CL0164,2024-04-21,Food,Campus canteen,141,Expense,Cash
+CL0165,2024-04-04,Transport,Metro,64,Expense,Cash
+CL0166,2024-04-13,Health,Pharmacy,323,Expense,Card
+CL0167,2024-04-01,Transport,Bus,50,Expense,UPI
+CL0168,2024-04-07,Entertainment,Cinema,259,Expense,UPI
+CL0169,2024-04-30,Shopping,Stationery shop,250,Refund,Card
+CL0170,2024-05-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0171,2024-05-05,Utilities,Mobile recharge,262,Expense,UPI
+CL0172,2024-05-25,Transport,Metro,54,Expense,Cash
+CL0173,2024-05-18,Transport,Metro,48,Expense,UPI
+CL0174,2024-05-06,Transport,Metro,49,Expense,Card
+CL0175,2024-05-30,Transport,Metro,127,Expense,UPI
+CL0176,2024-05-11,Shopping,Stationery shop,344,Expense,Cash
+CL0177,2024-05-02,Food,Grocery shop,271,Expense,UPI
+CL0178,2024-05-10,Food,Grocery shop,170,Expense,Cash
+CL0179,2024-05-20,Entertainment,Cinema,226,Expense,Cash
+CL0180,2024-05-03,Transport,Metro,39,Expense,Card
+CL0181,2024-05-16,Food,Grocery shop,244,Expense,Card
+CL0182,2024-05-19,Shopping,Stationery shop,434,Expense,UPI
+CL0183,2024-05-20,Education,Bookstore,421,Expense,UPI
+CL0184,2024-05-31,Entertainment,Cinema,141,Expense,Card
+CL0185,2024-05-04,Food,Grocery shop,341,Expense,Cash
+CL0186,2024-05-17,Health,Pharmacy,93,Expense,Card
+CL0187,2024-05-01,Transport,Metro,43,Expense,Cash
+CL0188,2024-05-12,Shopping,Stationery shop,417,Expense,UPI
+CL0189,2024-05-13,Transport,Bus,70,Expense,Card
+CL0190,2024-05-06,Food,Campus canteen,62,Expense,Card
+CL0191,2024-05-15,Shopping,Stationery shop,423,Expense,Cash
+CL0192,2024-05-25,Food,Campus canteen,218,Expense,UPI
+CL0193,2024-05-14,Transport,Metro,75,Expense,UPI
+CL0194,2024-05-21,Transport,Bus,29,Expense,UPI
+CL0195,2024-05-21,Shopping,Stationery shop,178,Expense,Card
+CL0196,2024-05-27,Food,Campus canteen,238,Expense,Card
+CL0197,2024-05-22,Food,Campus canteen,149,Expense,Cash
+CL0198,2024-05-11,Food,Grocery shop,166,Expense,UPI
+CL0199,2024-05-21,Health,Pharmacy,234,Expense,UPI
+CL0200,2024-05-01,Food,Campus canteen,231,Expense,UPI
+CL0201,2024-05-24,Shopping,Stationery shop,170,Expense,Cash
+CL0202,2024-05-18,Transport,Bus,66,Expense,UPI
+CL0203,2024-05-02,Transport,Bus,30,Expense,Cash
+CL0204,2024-05-28,Education,Printing centre,54,Expense,UPI
+CL0205,2024-05-16,Education,Printing centre,97,Expense,UPI
+CL0206,2024-05-09,Education,Printing centre,33,Expense,Card
+CL0207,2024-05-21,Entertainment,Cinema,321,Expense,Cash
+CL0208,2024-05-07,Education,Printing centre,32,Expense,UPI
+CL0209,2024-05-12,Shopping,Stationery shop,132,Expense,Cash
+CL0210,2024-05-15,Food,Campus canteen,98,Expense,UPI
+CL0211,2024-05-31,Shopping,Stationery shop,275,Refund,Card
+CL0212,2024-06-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0213,2024-06-05,Utilities,Mobile recharge,374,Expense,UPI
+CL0214,2024-06-19,Food,Campus canteen,234,Expense,Card
+CL0215,2024-06-11,Food,Grocery shop,232,Expense,Cash
+CL0216,2024-06-19,Food,Grocery shop,221,Expense,Cash
+CL0217,2024-06-29,Education,Bookstore,185,Expense,Cash
+CL0218,2024-06-04,Education,Printing centre,37,Expense,Cash
+CL0219,2024-06-05,Food,Campus canteen,165,Expense,UPI
+CL0220,2024-06-19,Transport,Bus,61,Expense,Card
+CL0221,2024-06-26,Entertainment,Cinema,261,Expense,Card
+CL0222,2024-06-13,Shopping,Stationery shop,284,Expense,UPI
+CL0223,2024-06-30,Food,Grocery shop,307,Expense,UPI
+CL0224,2024-06-30,Entertainment,Cinema,418,Expense,Card
+CL0225,2024-06-04,Food,Campus canteen,83,Expense,UPI
+CL0226,2024-06-20,Education,Printing centre,80,Expense,Card
+CL0227,2024-06-23,Food,Campus canteen,215,Expense,Cash
+CL0228,2024-06-28,Education,Bookstore,502,Expense,Cash
+CL0229,2024-06-30,Food,Campus canteen,80,Expense,Cash
+CL0230,2024-06-26,Education,Printing centre,32,Expense,UPI
+CL0231,2024-06-11,Shopping,Stationery shop,343,Expense,UPI
+CL0232,2024-06-20,Shopping,Stationery shop,370,Expense,UPI
+CL0233,2024-06-20,Transport,Bus,67,Expense,Cash
+CL0234,2024-06-28,Food,Grocery shop,202,Expense,Card
+CL0235,2024-06-21,Transport,Metro,62,Expense,Card
+CL0236,2024-06-06,Food,Grocery shop,215,Expense,UPI
+CL0237,2024-06-05,Shopping,Stationery shop,398,Expense,Cash
+CL0238,2024-06-05,Food,Campus canteen,250,Expense,Cash
+CL0239,2024-06-14,Transport,Bus,29,Expense,UPI
+CL0240,2024-06-18,Shopping,Stationery shop,209,Expense,Cash
+CL0241,2024-06-02,Health,Pharmacy,320,Expense,Card
+CL0242,2024-06-20,Transport,Bus,63,Expense,UPI
+CL0243,2024-06-21,Health,Pharmacy,126,Expense,UPI
+CL0244,2024-06-25,Transport,Metro,60,Expense,Card
+CL0245,2024-06-20,Health,Pharmacy,359,Expense,Cash
+CL0246,2024-06-22,Entertainment,Cinema,288,Expense,Cash
+CL0247,2024-06-29,Shopping,Stationery shop,478,Expense,UPI
+CL0248,2024-06-09,Food,Grocery shop,136,Expense,Card
+CL0249,2024-06-08,Entertainment,Cinema,385,Expense,UPI
+CL0250,2024-06-17,Shopping,Stationery shop,496,Expense,Cash
+CL0251,2024-06-08,Transport,Bus,35,Expense,Card
+CL0252,2024-06-13,Transport,Metro,71,Expense,Card
+CL0253,2024-06-30,Shopping,Stationery shop,300,Refund,Card
+CL0254,2024-07-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0255,2024-07-05,Utilities,Mobile recharge,285,Expense,UPI
+CL0256,2024-07-16,Education,Bookstore,266,Expense,UPI
+CL0257,2024-07-17,Shopping,Stationery shop,256,Expense,UPI
+CL0258,2024-07-14,Education,Bookstore,380,Expense,UPI
+CL0259,2024-07-28,Entertainment,Cinema,389,Expense,Card
+CL0260,2024-07-10,Health,Pharmacy,206,Expense,Cash
+CL0261,2024-07-29,Shopping,Stationery shop,344,Expense,Card
+CL0262,2024-07-23,Shopping,Stationery shop,381,Expense,UPI
+CL0263,2024-07-24,Shopping,Stationery shop,290,Expense,Card
+CL0264,2024-07-31,Entertainment,Cinema,413,Expense,UPI
+CL0265,2024-07-04,Food,Campus canteen,203,Expense,Cash
+CL0266,2024-07-11,Entertainment,Cinema,163,Expense,UPI
+CL0267,2024-07-27,Education,Bookstore,229,Expense,Cash
+CL0268,2024-07-25,Shopping,Stationery shop,152,Expense,Card
+CL0269,2024-07-12,Education,Bookstore,518,Expense,Cash
+CL0270,2024-07-16,Education,Bookstore,696,Expense,UPI
+CL0271,2024-07-12,Transport,Metro,97,Expense,UPI
+CL0272,2024-07-01,Transport,Metro,58,Expense,Cash
+CL0273,2024-07-20,Education,Printing centre,57,Expense,Cash
+CL0274,2024-07-15,Shopping,Stationery shop,443,Expense,Cash
+CL0275,2024-07-10,Food,Grocery shop,342,Expense,Cash
+CL0276,2024-07-26,Education,Bookstore,436,Expense,Card
+CL0277,2024-07-08,Transport,Bus,17,Expense,Card
+CL0278,2024-07-05,Transport,Bus,16,Expense,Card
+CL0279,2024-07-31,Transport,Bus,20,Expense,UPI
+CL0280,2024-07-10,Education,Printing centre,24,Expense,Card
+CL0281,2024-07-20,Transport,Bus,24,Expense,Cash
+CL0282,2024-07-24,Education,Bookstore,256,Expense,Card
+CL0283,2024-07-30,Education,Bookstore,340,Expense,Card
+CL0284,2024-07-12,Transport,Bus,55,Expense,UPI
+CL0285,2024-07-03,Entertainment,Cinema,168,Expense,Cash
+CL0286,2024-07-25,Education,Printing centre,75,Expense,UPI
+CL0287,2024-07-11,Food,Campus canteen,92,Expense,Cash
+CL0288,2024-07-20,Transport,Bus,57,Expense,Card
+CL0289,2024-07-03,Shopping,Stationery shop,295,Expense,Card
+CL0290,2024-07-10,Food,Grocery shop,129,Expense,Cash
+CL0291,2024-07-05,Health,Pharmacy,110,Expense,Cash
+CL0292,2024-07-09,Shopping,Stationery shop,334,Expense,Card
+CL0293,2024-07-28,Food,Campus canteen,218,Expense,Card
+CL0294,2024-07-05,Transport,Metro,130,Expense,UPI
+CL0295,2024-07-31,Shopping,Stationery shop,325,Refund,Card
+CL0296,2024-07-21,Education,Course materials,2700,Expense,Card
+CL0297,2024-08-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0298,2024-08-05,Utilities,Mobile recharge,378,Expense,UPI
+CL0299,2024-08-28,Transport,Bus,34,Expense,Cash
+CL0300,2024-08-05,Food,Grocery shop,274,Expense,Cash
+CL0301,2024-08-02,Transport,Bus,16,Expense,UPI
+CL0302,2024-08-28,Health,Pharmacy,172,Expense,Cash
+CL0303,2024-08-19,Education,Printing centre,75,Expense,Card
+CL0304,2024-08-13,Entertainment,Cinema,232,Expense,UPI
+CL0305,2024-08-12,Entertainment,Cinema,278,Expense,Cash
+CL0306,2024-08-15,Entertainment,Cinema,359,Expense,UPI
+CL0307,2024-08-04,Transport,Bus,29,Expense,Cash
+CL0308,2024-08-04,Transport,Metro,51,Expense,Card
+CL0309,2024-08-25,Health,Pharmacy,308,Expense,Cash
+CL0310,2024-08-13,Shopping,Stationery shop,363,Expense,Cash
+CL0311,2024-08-12,Education,Printing centre,36,Expense,Card
+CL0312,2024-08-12,Food,Campus canteen,165,Expense,UPI
+CL0313,2024-08-04,Transport,Metro,121,Expense,Card
+CL0314,2024-08-27,Transport,Metro,113,Expense,Cash
+CL0315,2024-08-22,Education,Printing centre,35,Expense,Cash
+CL0316,2024-08-18,Entertainment,Cinema,331,Expense,UPI
+CL0317,2024-08-07,Entertainment,Cinema,449,Expense,UPI
+CL0318,2024-08-20,Shopping,Stationery shop,336,Expense,UPI
+CL0319,2024-08-09,Food,Grocery shop,135,Expense,Cash
+CL0320,2024-08-01,Shopping,Stationery shop,316,Expense,Card
+CL0321,2024-08-10,Transport,Metro,102,Expense,Card
+CL0322,2024-08-05,Transport,Metro,49,Expense,Cash
+CL0323,2024-08-14,Entertainment,Cinema,351,Expense,Card
+CL0324,2024-08-03,Health,Pharmacy,329,Expense,Card
+CL0325,2024-08-26,Health,Pharmacy,259,Expense,Card
+CL0326,2024-08-18,Shopping,Stationery shop,402,Expense,UPI
+CL0327,2024-08-22,Transport,Bus,23,Expense,UPI
+CL0328,2024-08-02,Health,Pharmacy,181,Expense,Card
+CL0329,2024-08-20,Food,Campus canteen,211,Expense,UPI
+CL0330,2024-08-14,Education,Bookstore,177,Expense,Cash
+CL0331,2024-08-16,Shopping,Stationery shop,124,Expense,Cash
+CL0332,2024-08-26,Health,Pharmacy,374,Expense,UPI
+CL0333,2024-08-22,Health,Pharmacy,339,Expense,UPI
+CL0334,2024-08-11,Food,Grocery shop,166,Expense,UPI
+CL0335,2024-08-16,Entertainment,Cinema,432,Expense,Card
+CL0336,2024-08-12,Education,Printing centre,85,Expense,Card
+CL0337,2024-08-15,Transport,Bus,29,Expense,Cash
+CL0338,2024-08-31,Shopping,Stationery shop,350,Refund,Card
+CL0339,2024-09-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0340,2024-09-05,Utilities,Mobile recharge,418,Expense,UPI
+CL0341,2024-09-04,Education,Printing centre,92,Expense,Card
+CL0342,2024-09-28,Transport,Bus,50,Expense,Card
+CL0343,2024-09-10,Transport,Metro,119,Expense,Cash
+CL0344,2024-09-09,Education,Bookstore,688,Expense,Card
+CL0345,2024-09-01,Education,Bookstore,530,Expense,UPI
+CL0346,2024-09-09,Food,Grocery shop,220,Expense,Cash
+CL0347,2024-09-03,Shopping,Stationery shop,155,Expense,Card
+CL0348,2024-09-10,Food,Campus canteen,66,Expense,UPI
+CL0349,2024-09-06,Food,Grocery shop,173,Expense,UPI
+CL0350,2024-09-15,Health,Pharmacy,154,Expense,Card
+CL0351,2024-09-10,Education,Bookstore,669,Expense,Card
+CL0352,2024-09-07,Transport,Metro,86,Expense,Cash
+CL0353,2024-09-30,Food,Campus canteen,156,Expense,Cash
+CL0354,2024-09-18,Education,Bookstore,412,Expense,UPI
+CL0355,2024-09-19,Food,Campus canteen,202,Expense,UPI
+CL0356,2024-09-23,Transport,Metro,116,Expense,UPI
+CL0357,2024-09-22,Education,Bookstore,159,Expense,UPI
+CL0358,2024-09-15,Health,Pharmacy,225,Expense,Cash
+CL0359,2024-09-29,Education,Bookstore,418,Expense,Cash
+CL0360,2024-09-30,Health,Pharmacy,101,Expense,UPI
+CL0361,2024-09-19,Entertainment,Cinema,180,Expense,UPI
+CL0362,2024-09-30,Transport,Bus,41,Expense,Card
+CL0363,2024-09-07,Food,Grocery shop,295,Expense,Cash
+CL0364,2024-09-03,Education,Bookstore,181,Expense,Card
+CL0365,2024-09-02,Transport,Bus,55,Expense,Cash
+CL0366,2024-09-07,Transport,Bus,37,Expense,UPI
+CL0367,2024-09-10,Health,Pharmacy,180,Expense,UPI
+CL0368,2024-09-03,Entertainment,Cinema,205,Expense,Cash
+CL0369,2024-09-22,Transport,Bus,69,Expense,Cash
+CL0370,2024-09-14,Health,Pharmacy,120,Expense,Cash
+CL0371,2024-09-25,Transport,Metro,77,Expense,Cash
+CL0372,2024-09-25,Education,Bookstore,604,Expense,Cash
+CL0373,2024-09-08,Entertainment,Cinema,241,Expense,Cash
+CL0374,2024-09-25,Education,Printing centre,21,Expense,UPI
+CL0375,2024-09-19,Health,Pharmacy,260,Expense,Card
+CL0376,2024-09-21,Transport,Metro,87,Expense,Cash
+CL0377,2024-09-29,Food,Campus canteen,103,Expense,UPI
+CL0378,2024-09-21,Education,Bookstore,166,Expense,UPI
+CL0379,2024-09-06,Food,Grocery shop,258,Expense,Card
+CL0380,2024-09-30,Shopping,Stationery shop,375,Refund,Card
+CL0381,2024-10-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0382,2024-10-05,Utilities,Mobile recharge,406,Expense,UPI
+CL0383,2024-10-29,Transport,Metro,114,Expense,Cash
+CL0384,2024-10-28,Food,Grocery shop,160,Expense,Card
+CL0385,2024-10-07,Health,Pharmacy,109,Expense,UPI
+CL0386,2024-10-21,Education,Bookstore,572,Expense,Cash
+CL0387,2024-10-05,Education,Printing centre,49,Expense,Card
+CL0388,2024-10-04,Health,Pharmacy,90,Expense,Card
+CL0389,2024-10-20,Transport,Bus,58,Expense,UPI
+CL0390,2024-10-02,Education,Bookstore,317,Expense,Card
+CL0391,2024-10-23,Transport,Bus,64,Expense,Cash
+CL0392,2024-10-02,Health,Pharmacy,110,Expense,Cash
+CL0393,2024-10-30,Food,Campus canteen,221,Expense,Card
+CL0394,2024-10-05,Entertainment,Cinema,313,Expense,Cash
+CL0395,2024-10-11,Shopping,Stationery shop,419,Expense,Card
+CL0396,2024-10-23,Transport,Bus,34,Expense,UPI
+CL0397,2024-10-04,Food,Grocery shop,115,Expense,Card
+CL0398,2024-10-25,Shopping,Stationery shop,206,Expense,UPI
+CL0399,2024-10-05,Education,Printing centre,86,Expense,Card
+CL0400,2024-10-15,Health,Pharmacy,370,Expense,Cash
+CL0401,2024-10-26,Transport,Bus,26,Expense,UPI
+CL0402,2024-10-13,Shopping,Stationery shop,495,Expense,UPI
+CL0403,2024-10-27,Transport,Bus,46,Expense,Cash
+CL0404,2024-10-22,Health,Pharmacy,396,Expense,UPI
+CL0405,2024-10-25,Education,Bookstore,561,Expense,Cash
+CL0406,2024-10-02,Education,Bookstore,423,Expense,Card
+CL0407,2024-10-27,Health,Pharmacy,266,Expense,Cash
+CL0408,2024-10-30,Transport,Bus,56,Expense,Card
+CL0409,2024-10-20,Food,Grocery shop,224,Expense,Cash
+CL0410,2024-10-22,Entertainment,Cinema,223,Expense,Cash
+CL0411,2024-10-08,Transport,Metro,68,Expense,Cash
+CL0412,2024-10-19,Education,Bookstore,303,Expense,Card
+CL0413,2024-10-17,Transport,Bus,40,Expense,Cash
+CL0414,2024-10-28,Education,Printing centre,84,Expense,UPI
+CL0415,2024-10-15,Food,Grocery shop,243,Expense,UPI
+CL0416,2024-10-09,Entertainment,Cinema,186,Expense,Card
+CL0417,2024-10-06,Education,Printing centre,66,Expense,Card
+CL0418,2024-10-11,Shopping,Stationery shop,421,Expense,Cash
+CL0419,2024-10-28,Transport,Bus,49,Expense,Cash
+CL0420,2024-10-13,Transport,Bus,42,Expense,UPI
+CL0421,2024-10-17,Transport,Bus,28,Expense,Card
+CL0422,2024-10-31,Shopping,Stationery shop,400,Refund,Card
+CL0423,2024-10-21,Education,Course materials,2700,Expense,Card
+CL0424,2024-11-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0425,2024-11-05,Utilities,Mobile recharge,318,Expense,UPI
+CL0426,2024-11-13,Education,Printing centre,20,Expense,UPI
+CL0427,2024-11-07,Entertainment,Cinema,305,Expense,Cash
+CL0428,2024-11-06,Transport,Bus,23,Expense,Card
+CL0429,2024-11-16,Transport,Bus,44,Expense,UPI
+CL0430,2024-11-18,Entertainment,Cinema,242,Expense,Card
+CL0431,2024-11-24,Health,Pharmacy,189,Expense,UPI
+CL0432,2024-11-23,Transport,Metro,67,Expense,Cash
+CL0433,2024-11-14,Health,Pharmacy,239,Expense,UPI
+CL0434,2024-11-16,Shopping,Stationery shop,470,Expense,Card
+CL0435,2024-11-17,Transport,Metro,40,Expense,Cash
+CL0436,2024-11-19,Food,Campus canteen,171,Expense,UPI
+CL0437,2024-11-06,Entertainment,Cinema,175,Expense,UPI
+CL0438,2024-11-08,Transport,Metro,111,Expense,Card
+CL0439,2024-11-12,Shopping,Stationery shop,497,Expense,UPI
+CL0440,2024-11-28,Education,Bookstore,547,Expense,UPI
+CL0441,2024-11-28,Transport,Metro,57,Expense,Card
+CL0442,2024-11-19,Education,Printing centre,94,Expense,Cash
+CL0443,2024-11-05,Health,Pharmacy,324,Expense,Card
+CL0444,2024-11-16,Transport,Metro,81,Expense,Card
+CL0445,2024-11-10,Entertainment,Cinema,137,Expense,Cash
+CL0446,2024-11-24,Shopping,Stationery shop,185,Expense,Card
+CL0447,2024-11-30,Shopping,Stationery shop,203,Expense,Card
+CL0448,2024-11-30,Education,Bookstore,334,Expense,Cash
+CL0449,2024-11-07,Food,Grocery shop,244,Expense,Cash
+CL0450,2024-11-19,Transport,Metro,70,Expense,UPI
+CL0451,2024-11-27,Transport,Bus,16,Expense,Cash
+CL0452,2024-11-09,Food,Grocery shop,144,Expense,UPI
+CL0453,2024-11-15,Transport,Metro,95,Expense,UPI
+CL0454,2024-11-06,Food,Grocery shop,228,Expense,UPI
+CL0455,2024-11-08,Entertainment,Cinema,330,Expense,Card
+CL0456,2024-11-06,Education,Printing centre,26,Expense,Cash
+CL0457,2024-11-06,Education,Bookstore,489,Expense,Card
+CL0458,2024-11-23,Health,Pharmacy,348,Expense,Cash
+CL0459,2024-11-12,Health,Pharmacy,326,Expense,Cash
+CL0460,2024-11-23,Food,Grocery shop,278,Expense,UPI
+CL0461,2024-11-08,Health,Pharmacy,177,Expense,Cash
+CL0462,2024-11-23,Transport,Bus,24,Expense,Card
+CL0463,2024-11-24,Education,Printing centre,84,Expense,Cash
+CL0464,2024-11-13,Entertainment,Cinema,343,Expense,Cash
+CL0465,2024-11-30,Shopping,Stationery shop,425,Refund,Card
+CL0466,2024-12-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+CL0467,2024-12-05,Utilities,Mobile recharge,381,Expense,UPI
+CL0468,2024-12-13,Education,Printing centre,91,Expense,Card
+CL0469,2024-12-29,Shopping,Stationery shop,466,Expense,Card
+CL0470,2024-12-04,Shopping,Stationery shop,99,Expense,Card
+CL0471,2024-12-22,Food,Grocery shop,347,Expense,Card
+CL0472,2024-12-21,Education,Bookstore,161,Expense,UPI
+CL0473,2024-12-26,Transport,Metro,120,Expense,Cash
+CL0474,2024-12-22,Education,Printing centre,43,Expense,Cash
+CL0475,2024-12-28,Education,Bookstore,505,Expense,UPI
+CL0476,2024-12-01,Shopping,Stationery shop,449,Expense,Cash
+CL0477,2024-12-20,Food,Campus canteen,124,Expense,UPI
+CL0478,2024-12-07,Shopping,Stationery shop,368,Expense,Cash
+CL0479,2024-12-16,Shopping,Stationery shop,143,Expense,Cash
+CL0480,2024-12-09,Food,Grocery shop,228,Expense,Card
+CL0481,2024-12-15,Food,Campus canteen,176,Expense,Card
+CL0482,2024-12-23,Food,Campus canteen,77,Expense,UPI
+CL0483,2024-12-19,Food,Campus canteen,98,Expense,UPI
+CL0484,2024-12-13,Shopping,Stationery shop,422,Expense,UPI
+CL0485,2024-12-16,Health,Pharmacy,260,Expense,UPI
+CL0486,2024-12-22,Education,Printing centre,51,Expense,UPI
+CL0487,2024-12-24,Transport,Bus,49,Expense,UPI
+CL0488,2024-12-03,Entertainment,Cinema,392,Expense,UPI
+CL0489,2024-12-04,Education,Bookstore,328,Expense,Card
+CL0490,2024-12-10,Food,Campus canteen,134,Expense,UPI
+CL0491,2024-12-08,Food,Grocery shop,125,Expense,Cash
+CL0492,2024-12-20,Transport,Bus,60,Expense,Cash
+CL0493,2024-12-20,Food,Grocery shop,348,Expense,UPI
+CL0494,2024-12-15,Education,Printing centre,25,Expense,Card
+CL0495,2024-12-16,Entertainment,Cinema,301,Expense,Card
+CL0496,2024-12-15,Food,Grocery shop,254,Expense,UPI
+CL0497,2024-12-30,Education,Printing centre,51,Expense,Cash
+CL0498,2024-12-24,Transport,Bus,64,Expense,Card
+CL0499,2024-12-24,Shopping,Stationery shop,490,Expense,Cash
+CL0500,2024-12-14,Food,Grocery shop,156,Expense,Card
+CL0501,2024-12-10,Education,Printing centre,89,Expense,Card
+CL0502,2024-12-15,Health,Pharmacy,137,Expense,Card
+CL0503,2024-12-04,Health,Pharmacy,114,Expense,Card
+CL0504,2024-12-01,Education,Printing centre,72,Expense,Card
+CL0505,2024-12-01,Education,Bookstore,689,Expense,UPI
+CL0506,2024-12-07,Transport,Bus,66,Expense,Cash
+CL0507,2024-12-31,Shopping,Stationery shop,450,Refund,Card
+CL0001,2024-01-01,Housing,Hostel accommodation,6000,Expense,Bank transfer
+BAD1,2024-02-30,Food,Invalid date,100,Expense,Cash
+BAD2,2024-04-12,Food,Invalid amount,-100,Expense,Cash

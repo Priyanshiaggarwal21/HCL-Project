@@ -1,0 +1,1 @@
+PASS: initial totals, breach count, month/category filters, filter-independent budget status, CSV export, reset, all 507 transaction rows, no JS errors. Chromium headless.

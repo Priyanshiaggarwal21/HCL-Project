@@ -1,0 +1,17 @@
+{
+  "name": "CampusLedger Violet",
+  "dataColors": [
+    "#6943A5",
+    "#C47A37",
+    "#537AB7",
+    "#739A88",
+    "#BB628B",
+    "#509DA2",
+    "#D16B61",
+    "#8870B7",
+    "#9993A7"
+  ],
+  "background": "#F7F4FA",
+  "foreground": "#272238",
+  "tableAccent": "#6943A5"
+}

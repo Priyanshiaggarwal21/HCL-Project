@@ -1,0 +1,5 @@
+issue,before,after
+Duplicate transaction ID,1,0
+Invalid date,1,0
+Invalid amount,1,0
+Blank/unknown category,1,0
